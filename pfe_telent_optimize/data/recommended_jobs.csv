@@ -1,0 +1,313 @@
+link,location,title,company,salary,desc,keywords,similarity
+https://www.indeed.ca/rc/clk?jk=3cb4debf160a00b0&fccid=1b217912a3042c02&vjs=3,"toronto,on",data engineer,manulife,,"are you looking for unlimited opportunities to develop and succeed? with work that challenges and makes a difference, within a flexible and supportive environment, we can help our customers achieve their dreams and aspirations.
+
+job description
+the data engineer has primary responsibility for:
+
+modern data architecture: setting the strategic rollout, selection and delivery of proven as well as emerging tooling to ensure that data pipelines are scalable, repeatable and secure serving multiple users within the organization. the incumbent is responsible for implementing highly complex, multi-faceted big data initiatives associated the following functions areas:
+translate functional and technical requirements into detailed design and high performing capabilities;
+design and build data patterns and services - both batch, real-time and complex event handing - leveraging open technologies;
+ensure the timely delivery to meet project timeline by automating development and deployment tasks;
+
+governance and controls: responsible for ensuring all data management processes conform to standard operating procedures and aligns with how a modern data architecture aligns to enterprise technology standards and policies; contribute and provide guidance around data quality, metadata management, data stewardship and security, and access controls.
+
+innovation and continuous improvement: evaluate new data technologies and capabilities that are value-driven; work closely with manulife’s innovation teams (i.e., loft), remain current with industry advancements working closely external vendors as well connected to the apache foundation projects;
+
+required knowledge and skills:
+demonstrated 3-5 years of experience in big data/data management including a university degree in engineering, computer science or equivalent program;
+with experience in data technologies and the use of data to support software development, advanced analytics and reporting. particular focus on cloud (azure) and hadoop-based technologies and programming or scripting languages like java, scala, linux, c++, php, ruby, python, r and sas. also, knowledge should be present regarding different (nosql or rdbms) databases such as hawq/hdb, mongodb, cassandra or hbase; working experience with modern data streaming process with kafka, apache spark, flink and data ingestion framework nifi, hive, pig, etc.
+experience with security/data protection solutions, kerberos, active directory, hdfs access control, oauth2, openid, ldap
+experience with network layer security design in vpn, firewall, loadbalancer
+experience and capability in translating non-technical user requests into technical specifications and solutions that meet these requirements;
+with experience on organizational and time management skills, with ability to multi-task. ability to work with minimal or no supervision while performing duties; has the ability and initiative to organize various functions necessary to accomplish department activities or goals and be a strong team player.
+if you are ready to unleash your potential it’s time to start your career with manulife/john hancock.
+
+about manulife
+manulife financial corporation is a leading international financial services group that helps people achieve their dreams and aspirations by putting customers' needs first and providing the right advice and solutions. we operate as john hancock in the united states and manulife elsewhere. we provide financial advice, insurance, as well as wealth and asset management solutions for individuals, groups and institutions. at the end of 2016, we had approximately 35,000 employees, 70,000 agents, and thousands of distribution partners, serving more than 22 million customers. at the end of 2016, we had $977 billion (us$728 billion) in assets under management and administration, and in the previous 12 months we made almost $26 billion in payments to our customers.
+
+
+
+our principal operations are in asia, canada and the united states where we have served customers for more than 100 years. with our global headquarters in toronto, canada, we trade as 'mfc' on the toronto, new york, and the philippine stock exchanges and under '945' in hong kong.
+
+
+manulife is committed to supporting a culture of diversity and accessibility across the organization. it is our priority to remove barriers to provide equal access to employment. a human resources representative will consult with applicants contacted to participate at any stage of the recruitment process who request an accommodation. information received regarding the accommodation needs of applicants will be addressed confidentially.","['azure', 'java', 'hive', 'c++', 'php', 'ruby', 'hadoop', 'python', 'spark', 'nosql', 'pig', 'rdbms', 'scala', 'mongodb', 'hbase', 'sas', 'r', 'cassandra']",0.28125
+https://www.indeed.ca/rc/clk?jk=981182cdf828e516&fccid=2fc94816d368458b&vjs=3,"montréal,qc",data engineer / ingénieur de données,ivado labs,,"job description
+
+the data engineer is responsible for the data lifecycle, from collection to retention. data completeness and accuracy is a constant preoccupation for the data engineer, and as such he/she oversees the design data warehouse, as well as the ingestion and integration of data. the ideal candidate has solid knowledge of data, database design, programming, data collection, data warehousing, and data cleansing. the data engineer will work hand in hand with the data scientists and the product delivery team.
+responsibilities
+manipulate and prepare data, including supporting the feature engineering exercise, for consumption by machine learning and optimization models.
+architect and implement highly scalable data management systems that ingest and integrate large volumes of data from different sources
+design, build, and productize complex data pipelines, including etl/elt jobs, to process disparate, dirty data sources and form a high integrity, high quality, clean data asset
+monitor and track data quality and data flow dynamics
+improve data foundational procedures, guidelines, and standards
+integrate new data management technologies and software engineering tools into existing structures
+create custom software components and analytics applications
+collaborate with other engineers, data scientists and stakeholders, taking learning and leadership opportunities as they arise
+ensure client’s needs are addressed
+requirements
+bachelor's degree in computer science, engineering, or related field
+master’s degree an asset
+a minimum of 3 years industry experience working with data, coding and scripting (python/java/scala/sql/js/bash), design and testing
+a minimum of 3 years experience developing large data systems
+a minimum of 3 years experience in data modeling of nosql and sql databases
+a minimum of 3 years experience with at least one the following: hadoop ecosystem, spark, cassandra, dynamodb, redis, or other large-scale data management platform (preferably cloud)
+experience with aws/gcp/azure suite such as: bigquery, bigtable, cosmo db, s3, redshift, emr, glue/athena, an asset
+experience with kafka, kinesis, flume, hdfs, hive, an asset
+experience with usage and deployment of machine learning tools such as scikit-learn, mllib, tensorflow, an asset
+solid knowledge of cs fundamentals in algorithms and data structures
+willingness to participate in all levels of project work when necessary
+excellent english written and verbal communication skills, french an asset skills
+ability to handle complex long-term focused projects involving multiple disciplines and lines of business
+ability to work independently and with management on highly visible, divisional and cross-divisional complex projects
+creative thinker with excellent problem solving abilities
+ability to thrive in a fast-paced, performance-driven environment
+team player with solid interpersonal skills
+customer oriented focus
+
+l’ingénieur de données est responsable du cycle de vie des données, de la collection à la rétention. l’intégralité et la précision des données est une préoccupation constante pour l’ingénieur de données, et de ce fait il/elle supervise l'entrepôt de données design, ainsi que l’ingestion et l’intégration des données. le candidat idéal possède de solides connaissances en matière de données, de la conception des bases de données, de programmation, de la collecte de données, de l’entreposage de données et du nettoyage de données. l’ingénieur de données collabore main dans la main avec le scientifique de données et l’équipe de livraison de produits.
+responsabilités
+concevoir, construire, installer et maintenir des systèmes de gestion des données évolutifs qui ingèrent et intègrent un gros volume de données sensibles et temporelles provenant de différentes sources
+concevoir, bâtir et mesurer des tâches etc/elt complexes afin de traiter des sources de données disparates ou douteuses et former des données exactes, intègres et de haute qualité
+surveiller la qualité et le flux des données
+améliorer les procédures, directives et normes fondamentales de données
+intégrer aux structures existantes de nouvelles technologies de gestion des données et des outils logiciels d’ingénierie
+créer des composants de logiciel personnalisés et des applications d’analyse
+collaborer avec d’autres ingénieurs, scientifiques des données et parties prenantes, saisissant les opportunités d’apprentissage et de leadership lorsqu’elles se présentent
+s’assure que les besoins et attentes du client sont rencontrées.
+
+qualifications
+
+exigences
+baccalauréat en informatique, ingénierie, ou un domaine connexe
+maîtrise un atout
+un minimum de 3 années d’expérience dans un rôle traitant les données, le codage, le scriptage (python/sql/cql/aws/js/bash), le design et les essais
+• un minimum de 3 années d’expérience en développement et administration de systèmes de données importants • un minimum de 3 années d’expérience en modélisation des données et administration de bases de données nosql et sql
+un minimum de 3 années d’expérience avec au moins deux des fonctions suivantes : hadoop ecosystem, spark
+expérience avec la suite aws (s3, redshift, emr, glue/athena) un atout
+expérience avec la suite gcp (gcs, bigquery) un atout
+expérience avec kafka, kinesis, flume, hdfs, hive,un atout
+expérience avec l’utilisation et le déploiement des outils d’apprentissage machine tels que scikit-learn, mllib, tensorflow, un atout
+solide connaissance des essentiels informatiques en termes d’algorithmes et de structures de données
+volonté de participer à tous les niveaux des projets au besoin
+maîtrise de l’anglais tant à l’oral qu'à l’écrit, français un atout
+capacité de gérer des projets complexes à long terme impliquant de multiples disciplines et lignes d’affaires
+capacité à travailler de façon indépendante et avec la direction sur des projets transverses complexes et à grande visibilité
+esprit créatif et excellentes aptitudes à résoudre des problèmes
+habileté à travailler dans un environnement orienté sur la performance et au rythme rapide
+esprit d’équipe et fortes compétences relationnelles
+orienté client
+
+additional information
+
+null","['azure', 'java', 'etl', 'aws', 'hive', 'sql', 'hadoop', 'python', 'spark', 'nosql', 'flume', 'scala', 'master', 'bash', 'bachelor', 'scikit', 'r', 'cassandra', 'tensorflow', 'bigquery']",0.2727272727272727
+https://www.indeed.ca/pagead/clk?mo=r&ad=-6nylbfkn0c6nkfhsimbxfbp_e9a0zdpcm_qszkynnipa1s70pni9yvp2tm5cufohvxmgt72fy3efshd9vmaf7ma5v5jl41oa37a_vr2m0ca0cyezaveeh4splchxpnlt9kizj_uep5nma9dobxaqjqqvqg2yxwrycgm-gnizpro-qq6h6ggkkw8kid7hpb58rmyzijxjxeivq74kufsev0zcdeqnh0sparst3n2chyy0kzl9buel1dtcdbsbeol2_nt3efgl1xepfhyxi92esydgqkz0youo3ezetomnqlwop4758wmrmzicdt6nna0my7u3qxe_rbqr49xtsvkahfy8nkdlqumoy8qxmgykujonge9kfo0g-567mqdcpxu8amg_rlitw_i6mif0l8chow3x7rmaot3g3vzl5yfkmvvveyxy9hnnvtb2tbmayc97gns_y1yfx8yac4tgfuk0hmxddyxv_gcgmlmgkriaxl9z-udte-hsgxmf64re0ryjhgh3plgmh-h9ujx40tbc9pxzzufsiymz0miwvngm_yyao0q6syl_8wuiroswkp3&vjs=3&p=4&sk=&fvj=0,"montréal,qc",data engineer / ingénieur de données,ivado labs,,"job description
+
+the data engineer is responsible for the data lifecycle, from collection to retention. data completeness and accuracy is a constant preoccupation for the data engineer, and as such he/she oversees the design data warehouse, as well as the ingestion and integration of data. the ideal candidate has solid knowledge of data, database design, programming, data collection, data warehousing, and data cleansing. the data engineer will work hand in hand with the data scientists and the product delivery team.
+responsibilities
+manipulate and prepare data, including supporting the feature engineering exercise, for consumption by machine learning and optimization models.
+architect and implement highly scalable data management systems that ingest and integrate large volumes of data from different sources
+design, build, and productize complex data pipelines, including etl/elt jobs, to process disparate, dirty data sources and form a high integrity, high quality, clean data asset
+monitor and track data quality and data flow dynamics
+improve data foundational procedures, guidelines, and standards
+integrate new data management technologies and software engineering tools into existing structures
+create custom software components and analytics applications
+collaborate with other engineers, data scientists and stakeholders, taking learning and leadership opportunities as they arise
+ensure client’s needs are addressed
+
+l’ingénieur de données est responsable du cycle de vie des données, de la collection à la rétention. l’intégralité et la précision des données est une préoccupation constante pour l’ingénieur de données, et de ce fait il/elle supervise l'entrepôt de données design, ainsi que l’ingestion et l’intégration des données. le candidat idéal possède de solides connaissances en matière de données, de la conception des bases de données, de programmation, de la collecte de données, de l’entreposage de données et du nettoyage de données. l’ingénieur de données collabore main dans la main avec le scientifique de données et l’équipe de livraison de produits.
+
+responsabilités
+
+concevoir, construire, installer et maintenir des systèmes de gestion des données évolutifs qui ingèrent et intègrent un gros volume de données sensibles et temporelles provenant de différentes sources
+concevoir, bâtir et mesurer des tâches etc/elt complexes afin de traiter des sources de données disparates ou douteuses et former des données exactes, intègres et de haute qualité
+surveiller la qualité et le flux des données
+améliorer les procédures, directives et normes fondamentales de données
+intégrer aux structures existantes de nouvelles technologies de gestion des données et des outils logiciels d’ingénierie
+créer des composants de logiciel personnalisés et des applications d’analyse
+collaborer avec d’autres ingénieurs, scientifiques des données et parties prenantes, saisissant les opportunités d’apprentissage et de leadership lorsqu’elles se présentent
+s’assure que les besoins et attentes du client sont rencontrées.
+
+qualifications
+
+requirements
+bachelor's degree in computer science, engineering, or related field
+master’s degree an asset
+a minimum of 3 years industry experience working with data, coding and scripting (python/java/scala/sql/js/bash), design and testing
+a minimum of 3 years experience developing large data systems
+a minimum of 3 years experience in data modeling of nosql and sql databases
+a minimum of 3 years experience with at least one the following: hadoop ecosystem, spark, cassandra, dynamodb, redis, or other large-scale data management platform (preferably cloud)
+experience with aws/gcp/azure suite such as: bigquery, bigtable, cosmo db, s3, redshift, emr, glue/athena, an asset
+experience with kafka, kinesis, flume, hdfs, hive, an asset
+experience with usage and deployment of machine learning tools such as scikit-learn, mllib, tensorflow, an asset
+solid knowledge of cs fundamentals in algorithms and data structures
+willingness to participate in all levels of project work when necessary
+excellent english written and verbal communication skills, french an asset skills
+ability to handle complex long-term focused projects involving multiple disciplines and lines of business
+ability to work independently and with management on highly visible, divisional and cross-divisional complex projects
+creative thinker with excellent problem solving abilities
+ability to thrive in a fast-paced, performance-driven environment
+team player with solid interpersonal skills
+customer oriented focus
+
+exigences
+
+baccalauréat en informatique, ingénierie, ou un domaine connexe
+maîtrise un atout
+un minimum de 3 années d’expérience dans un rôle traitant les données, le codage, le scriptage (python/sql/cql/aws/js/bash), le design et les essais
+• un minimum de 3 années d’expérience en développement et administration de systèmes de données importants • un minimum de 3 années d’expérience en modélisation des données et administration de bases de données nosql et sql
+un minimum de 3 années d’expérience avec au moins deux des fonctions suivantes : hadoop ecosystem, spark
+expérience avec la suite aws (s3, redshift, emr, glue/athena) un atout
+expérience avec la suite gcp (gcs, bigquery) un atout
+expérience avec kafka, kinesis, flume, hdfs, hive,un atout
+expérience avec l’utilisation et le déploiement des outils d’apprentissage machine tels que scikit-learn, mllib, tensorflow, un atout
+solide connaissance des essentiels informatiques en termes d’algorithmes et de structures de données
+volonté de participer à tous les niveaux des projets au besoin
+maîtrise de l’anglais tant à l’oral qu'à l’écrit, français un atout
+
+compétences
+
+capacité de gérer des projets complexes à long terme impliquant de multiples disciplines et lignes d’affaires
+capacité à travailler de façon indépendante et avec la direction sur des projets transverses complexes et à grande visibilité
+esprit créatif et excellentes aptitudes à résoudre des problèmes
+habileté à travailler dans un environnement orienté sur la performance et au rythme rapide
+esprit d’équipe et fortes compétences relationnelles
+orienté client
+
+
+additional information
+
+null","['azure', 'java', 'etl', 'aws', 'hive', 'sql', 'hadoop', 'python', 'spark', 'nosql', 'flume', 'scala', 'master', 'bash', 'bachelor', 'scikit', 'r', 'cassandra', 'tensorflow', 'bigquery']",0.2727272727272727
+https://www.indeed.ca/pagead/clk?mo=r&ad=-6nylbfkn0c6nkfhsimbxfbp_e9a0zdpcm_qszkynnipa1s70pni9yvp2tm5cufohvxmgt72fy3efshd9vmaf7ma5v5jl41oa37a_vr2m0ca0cyezaveeh4splchxpnlt9kizj_uep5nma9dobxaqjqqvqg2yxwrycgm-gnizprjp9okqpr4uva2vkdo_xaq6iqvpbvp5fzbbkuclkzbnqgd0y7py0xxz98sfepu56dvu-tsl7zovexvsuztv8u-v4rk6c46bnxl5jihyyrnknkmn8xabvrevp2y7tedie7fypgzobwtoe4-g-rphxpw0rdirpceair2coagxdyphwtvaw13xhzvc8ekhqi9uf0g9sxikabnnrh-sxrghuj-pvlaboxe0nasboj-qqif6sa2hj6q-vbpfbwsvmie9nkwgecwg1vajqhnxt-gciv6uwqpfqay5j1ygszt2wgh97wkdz3sgytem0y7teezy83zcmyoqev0n-wtyliizlcbaedslbw_9f8ql2rgo7dybyeul2dyfeiz0sz_ddkqtfo2lewxhdxhs-czmsxenxqs&vjs=3&p=5&sk=&fvj=0,"montréal,qc",data engineer / ingénieur de données,ivado labs,,"job description
+
+the data engineer is responsible for the data lifecycle, from collection to retention. data completeness and accuracy is a constant preoccupation for the data engineer, and as such he/she oversees the design data warehouse, as well as the ingestion and integration of data. the ideal candidate has solid knowledge of data, database design, programming, data collection, data warehousing, and data cleansing. the data engineer will work hand in hand with the data scientists and the product delivery team.
+responsibilities
+manipulate and prepare data, including supporting the feature engineering exercise, for consumption by machine learning and optimization models.
+architect and implement highly scalable data management systems that ingest and integrate large volumes of data from different sources
+design, build, and productize complex data pipelines, including etl/elt jobs, to process disparate, dirty data sources and form a high integrity, high quality, clean data asset
+monitor and track data quality and data flow dynamics
+improve data foundational procedures, guidelines, and standards
+integrate new data management technologies and software engineering tools into existing structures
+create custom software components and analytics applications
+collaborate with other engineers, data scientists and stakeholders, taking learning and leadership opportunities as they arise
+ensure client’s needs are addressed
+
+l’ingénieur de données est responsable du cycle de vie des données, de la collection à la rétention. l’intégralité et la précision des données est une préoccupation constante pour l’ingénieur de données, et de ce fait il/elle supervise l'entrepôt de données design, ainsi que l’ingestion et l’intégration des données. le candidat idéal possède de solides connaissances en matière de données, de la conception des bases de données, de programmation, de la collecte de données, de l’entreposage de données et du nettoyage de données. l’ingénieur de données collabore main dans la main avec le scientifique de données et l’équipe de livraison de produits.
+
+responsabilités
+
+concevoir, construire, installer et maintenir des systèmes de gestion des données évolutifs qui ingèrent et intègrent un gros volume de données sensibles et temporelles provenant de différentes sources
+concevoir, bâtir et mesurer des tâches etc/elt complexes afin de traiter des sources de données disparates ou douteuses et former des données exactes, intègres et de haute qualité
+surveiller la qualité et le flux des données
+améliorer les procédures, directives et normes fondamentales de données
+intégrer aux structures existantes de nouvelles technologies de gestion des données et des outils logiciels d’ingénierie
+créer des composants de logiciel personnalisés et des applications d’analyse
+collaborer avec d’autres ingénieurs, scientifiques des données et parties prenantes, saisissant les opportunités d’apprentissage et de leadership lorsqu’elles se présentent
+s’assure que les besoins et attentes du client sont rencontrées.
+
+qualifications
+
+requirements
+bachelor's degree in computer science, engineering, or related field
+master’s degree an asset
+a minimum of 3 years industry experience working with data, coding and scripting (python/java/scala/sql/js/bash), design and testing
+a minimum of 3 years experience developing large data systems
+a minimum of 3 years experience in data modeling of nosql and sql databases
+a minimum of 3 years experience with at least one the following: hadoop ecosystem, spark, cassandra, dynamodb, redis, or other large-scale data management platform (preferably cloud)
+experience with aws/gcp/azure suite such as: bigquery, bigtable, cosmo db, s3, redshift, emr, glue/athena, an asset
+experience with kafka, kinesis, flume, hdfs, hive, an asset
+experience with usage and deployment of machine learning tools such as scikit-learn, mllib, tensorflow, an asset
+solid knowledge of cs fundamentals in algorithms and data structures
+willingness to participate in all levels of project work when necessary
+excellent english written and verbal communication skills, french an asset skills
+ability to handle complex long-term focused projects involving multiple disciplines and lines of business
+ability to work independently and with management on highly visible, divisional and cross-divisional complex projects
+creative thinker with excellent problem solving abilities
+ability to thrive in a fast-paced, performance-driven environment
+team player with solid interpersonal skills
+customer oriented focus
+
+exigences
+
+baccalauréat en informatique, ingénierie, ou un domaine connexe
+maîtrise un atout
+un minimum de 3 années d’expérience dans un rôle traitant les données, le codage, le scriptage (python/sql/cql/aws/js/bash), le design et les essais
+• un minimum de 3 années d’expérience en développement et administration de systèmes de données importants • un minimum de 3 années d’expérience en modélisation des données et administration de bases de données nosql et sql
+un minimum de 3 années d’expérience avec au moins deux des fonctions suivantes : hadoop ecosystem, spark
+expérience avec la suite aws (s3, redshift, emr, glue/athena) un atout
+expérience avec la suite gcp (gcs, bigquery) un atout
+expérience avec kafka, kinesis, flume, hdfs, hive,un atout
+expérience avec l’utilisation et le déploiement des outils d’apprentissage machine tels que scikit-learn, mllib, tensorflow, un atout
+solide connaissance des essentiels informatiques en termes d’algorithmes et de structures de données
+volonté de participer à tous les niveaux des projets au besoin
+maîtrise de l’anglais tant à l’oral qu'à l’écrit, français un atout
+
+compétences
+
+capacité de gérer des projets complexes à long terme impliquant de multiples disciplines et lignes d’affaires
+capacité à travailler de façon indépendante et avec la direction sur des projets transverses complexes et à grande visibilité
+esprit créatif et excellentes aptitudes à résoudre des problèmes
+habileté à travailler dans un environnement orienté sur la performance et au rythme rapide
+esprit d’équipe et fortes compétences relationnelles
+orienté client
+
+
+additional information
+
+null","['azure', 'java', 'etl', 'aws', 'hive', 'sql', 'hadoop', 'python', 'spark', 'nosql', 'flume', 'scala', 'master', 'bash', 'bachelor', 'scikit', 'r', 'cassandra', 'tensorflow', 'bigquery']",0.2727272727272727
+https://www.indeed.ca/company/g2-placements-ti/jobs/scientifique-de-donn%c3%a9e-principal-3f79f7b29101ca1f?fccid=a1a3325489f36dcf&vjs=3,"montréal,qc",scientifique de données principal,g2 placements ti,"$100,000 - $140,000 a year","$100,000 - $140,000 a year
+permanent
+scientifique principal des données (principal data scientist)
+nous recherchons en direct pour notre client, leader international, un scientifique principal des donnéessur montréal (québec, canada) pour un poste permanent.
+vous réglerez des problèmes analytiques complexes en collaboration avec une équipe mondiale d’experts et d’ingénieurs en technologie.
+vous devrez acquérir une expérience considérable à travailler avec nos systèmes de données afin d’élaborer des solutions de science des données à la fine pointe ...
+vos principales tâches :
+soutien à l’équipe d’analyse : concevoir et améliorer de façon continue des services qui règlent les problèmes opérationnels et guident une prise de décisions améliorée
+vous utiliserez vos grandes compétences pratiques en codage, dans r, python ou scala, pour :
+- effectuer une analyse exploratoire des ensembles de données afin d’élaborer et de parfaire des hypothèses préliminaires;
+- effectuer une analyse approfondie des données pour extraire et nettoyer les données de nos systèmes source;
+- utiliser les statistiques et les méthodes d’initiation à l’apprentissage automatique pour déterminer les principales caractéristiques des données;
+- concevoir des pipelines de données, à partir des systèmes source, pour des modèles de prédiction;
+- élaborer des interfaces permettant aux utilisateurs fonctionnels de visualiser l’information;
+- offrir une expertise sur les concepts statistiques, mathématiques et d’apprentissage automatique, en plus de chercher, de concevoir, de mettre en œuvre et de valider des algorithmes d’avant-garde et des modèles statistiques de prédiction dans le but d’extraire de l’information auprès de diverses sources de données.
+conditions
+idéalement, vous posséderez une maitrise ou un phd en statistique, en science informatique, en génie électrique ou dans un domaine connexe, combiné à plusieurs années d’expérience acquise dans le cadre de projets de sciences des données, préférablement menés à l’aide de méthodologies flexibles.
+vous devriez également avoir de l’expérience en lien avec l’un ou la totalité des éléments ci-dessous :
+- mise en œuvre de projets de science des données, notamment familiarité avec les bibliothèques et les cadres d’apprentissage automatique (p. ex. scikit learn, h2o, tensorflow);
+- aptitudes analytiques démontrées;
+- capacité de traduire les données en questions et commentaires significatifs;
+- expérience en génie logiciel (souhaitable);
+- expérience avec cloud (p. ex. aws ou azure) (souhaitable);
+- idéalement bilingue, français et anglais ;
+- expérience avec les architectures massivement parallèles, notamment l’utilisation de hadoop ou
+de spark (souhaitable).
+- expérience en utilisant les logiciels / systèmes suivants :
+* expérience avec les bases de données utilisant les langages informatiques: python (sci-kit learn, numpy, pandas, tensorflow, keras), r, matlab, sql
+* expérience dans la création et l'utilisation d'algorithmes et de statistiques avancés: régression, classification, simulation, analyse de scénarios, modélisation, regroupement, arbre de décision, pnl, etc.
+* connaissance et expérience des techniques de statistiques et d'exploration de données: glm / régression, boosting, analyse de réseau, etc.
+* expérience de visualisation / présentation de données pour les parties prenantes en utilisant: matplotlib, ggplot, seaborn, bokeh, plotly, d3, tableau, etc.
+* expérience d'utilisation de services web: s3, redshift, etc.
+* expérience avec les outils de données / informatiques distribués: map / reduce, hadoop, hive, spark (souhaitable)
+type d'emploi : temps plein, permanent
+salaire : 100 000,00$ à 140 000,00$ /année
+expérience:
+glm / régression, boosting, analyse de réseau, etc.: 1 an (souhaitée)
+projets de sciences de données: 5 ans (requise)
+création et l'utilisation d'algorithmes et de stat avancés: 1 an (souhaitée)
+map / reduce, hadoop, hive, spark: 1 an (souhaitée)
+scikit learn, h2o, tensorflow ou équivalent: 3 ans (souhaitée)
+matlab: 1 an (souhaitée)
+génie logiciel: 3 ans (souhaitée)
+traduction des données: 3 ans (souhaitée)
+r: 1 an (souhaitée)
+thon (sci-kit learn, numpy, pandas, tensorflow, keras): 1 an (souhaitée)
+matplotlib, ggplot, seaborn, bokeh, plotly, d3, tableau, etc: 1 an (souhaitée)
+sql: 1 an (souhaitée)
+services web: s3, redshift, etc.: 1 an (souhaitée)
+cloud (p. ex. aws ou azure): 3 ans (souhaitée)
+formation:
+maîtrise (souhaitée)
+lieu:
+ville-marie, montréal (souhaitée)
+langue:
+français (souhaitée)
+anglais (requise)","['azure', 'hadoop', 'scikit', 'python', 'numpy', 'scala', 'aws', 'phd', 'pandas', 'r', 'hive', 'tensorflow', 'd3', 'spark', 'tableau', 'sql', 'matlab', 'keras']",0.26153846153846155

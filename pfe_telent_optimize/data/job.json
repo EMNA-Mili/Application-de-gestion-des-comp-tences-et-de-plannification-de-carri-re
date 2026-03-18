@@ -1,0 +1,122 @@
+{
+    "Data Scientist": [
+        "Machine Learning",
+        "Data Analysis",
+        "Python",
+        "R",
+        "SQL",
+        "Big Data",
+        "Deep Learning",
+        "Statistics"
+    ],
+    "Software Engineer": [
+        "Java",
+        "C++",
+        "Software Development",
+        "Version Control (Git)",
+        "Agile Methodologies",
+        "Cloud Computing",
+        "API Development",
+        "Databases",
+        "UML",
+        "BPMN",
+        "CSS",
+        "html",
+        "mysql",
+        "mongodb"
+    ],
+    "Product Manager": [
+        "Project Planning",
+        "Risk Management",
+        "Team Leadership",
+        "Budgeting",
+        "Communication",
+        "Scrum",
+        "Agile",
+        "Stakeholder Management"
+    ],
+    "Web Developer": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Frontend Development",
+        "Backend Development",
+        "Web Design"
+    ],
+    "Business Analyst": [
+        "Data Visualization",
+        "Requirement Gathering",
+        "Business Process Mapping",
+        "SQL",
+        "Financial Analysis",
+        "Stakeholder Communication",
+        "Reporting",
+        "Problem Solving"
+    ],
+    "DevOps Engineer": [
+        "CI/CD",
+        "Docker",
+        "Kubernetes",
+        "Cloud Infrastructure",
+        "Automation",
+        "Linux",
+        "Networking",
+        "Monitoring Tools"
+    ],
+    "Network Engineer": [
+        "Operationg Systems",
+        "Network Protocols ",
+        "TCP/IP DNS",
+        "Cloud Infrastructure",
+        "Automation",
+        "Linux",
+        "Networking",
+        "Monitoring Tools"
+    ],
+    "Consultant IA": [
+        "Machine Learning",
+        "Deep Learning ",
+        "Python",
+        "R",
+        "Keras",
+        "Statistique",
+        "NLP",
+        "Java"
+    ],
+    "Data Analyste": [
+        "Power BI",
+        "Talend ",
+        "SSIS",
+        "SSRS",
+        "Spark",
+        "Nosql",
+        "Sql",
+        "Cloud Computing"
+    ],
+    "Architect Cloud": [
+        "Cloud Platform Proficiency",
+        "AWS",
+        "Azure",
+        "CI/CD",
+        "GitLab",
+        "Docker",
+        "Sql",
+        "Cloud Computing",
+        "NoSQL",
+        "Cost Management"
+    ],
+    "Security Engineer": [
+        "Network Security",
+        "IDS/IPS",
+        "VPN",
+        "Firewalls",
+        "IAM",
+        "Cloud Security",
+        "PCI-DSS",
+        "GDPR",
+        "EDR"
+        
+    ]
+}
